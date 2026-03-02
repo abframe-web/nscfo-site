@@ -1,0 +1,189 @@
+---
+// Footer component
+---
+
+<footer class="footer">
+  <div class="footer__inner container">
+    <div class="footer__brand">
+      <div class="footer__logo">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2L18.5 12L28 12L20.5 18L23 28L16 22L9 28L11.5 18L4 12L13.5 12L16 2Z" fill="#EEA62B"/>
+        </svg>
+        <span>
+          <strong>North Star</strong>
+          <small>ADVISORS</small>
+        </span>
+      </div>
+      <p class="footer__tagline">Fractional CFO for Energy & Mining</p>
+      <div class="footer__contact">
+        <a href="mailto:info@nscfo.com">info@nscfo.com</a>
+        <a href="https://www.linkedin.com/company/north-star-advisors" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>YOUR NEXT MOVE</h4>
+      <a href="/grow">Grow</a>
+      <a href="/raise-capital">Raise Capital</a>
+      <a href="/acquire">Acquire</a>
+      <a href="/exit">Exit</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>SECTORS</h4>
+      <a href="/upstream">Upstream Oil & Gas</a>
+      <a href="/mining">Mining</a>
+      <a href="/power">Power & Utilities</a>
+      <a href="/midstream">Midstream</a>
+      <a href="/oilfield-services">Oilfield Services</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>TOOLS</h4>
+      <a href="/tools/financeability-scorecard">Financeability Scorecard</a>
+      <a href="/tools/valuation-calculator">Valuation Calculator</a>
+      <a href="/tools/acquisition-estimator">Acquisition Estimator</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>INSIGHTS</h4>
+      <a href="/insights">Latest Articles</a>
+      <a href="/insights">All Insights</a>
+      <h4 style="margin-top: 24px;">COMPANY</h4>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom container">
+    <p>&copy; 2026 North Star Advisors. All rights reserved.</p>
+    <a href="#top" class="footer__back-top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--navy);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 80px;
+  }
+
+  .footer__inner {
+    display: grid;
+    grid-template-columns: 1.5fr repeat(4, 1fr);
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .footer__logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .footer__logo strong {
+    font-size: 1rem;
+    color: var(--cream);
+  }
+
+  .footer__logo small {
+    display: block;
+    font-size: 0.5625rem;
+    letter-spacing: 0.25em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  .footer__tagline {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+  }
+
+  .footer__contact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer__contact a {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.15s;
+  }
+
+  .footer__contact a:hover {
+    color: var(--cream);
+  }
+
+  .footer__col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer__col h4 {
+    font-family: var(--font-body);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cream);
+    margin-bottom: 4px;
+  }
+
+  .footer__col a {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    transition: color 0.15s;
+  }
+
+  .footer__col a:hover {
+    color: var(--cream);
+  }
+
+  .footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 24px;
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+  }
+
+  .footer__back-top {
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+    transition: color 0.15s;
+  }
+
+  .footer__back-top:hover {
+    color: var(--cream);
+  }
+
+  @media (max-width: 900px) {
+    .footer__inner {
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .footer__brand {
+      grid-column: span 2;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .footer__inner {
+      grid-template-columns: 1fr;
+    }
+    .footer__brand {
+      grid-column: span 1;
+    }
+  }
+</style>

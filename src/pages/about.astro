@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="About Brad Frame | North Star Advisors"
+  description="Brad Frame spent 20 years in energy finance at JP Morgan, Bank of America, and TransAlta. Now he works directly with energy and mining CEOs as their fractional CFO."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">About</span>
+      <h1>Brad Frame</h1>
+      <p>20 years in energy finance. Both sides of the table. Now working directly with CEOs who are building something worth building.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <div class="guide__photo-placeholder">
+          <span>BRAD FRAME</span>
+          <small>Principal, North Star Advisors</small>
+        </div>
+        <div class="credential-badges" style="margin-top: 16px;">
+          <span class="credential-badge">JP Morgan</span>
+          <span class="credential-badge">Bank of America</span>
+          <span class="credential-badge">TransAlta</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>The Background</h2>
+        <p>I spent 20 years in energy finance, from the investment banking desks at JP Morgan and Bank of America to corporate finance roles inside energy and mining companies. Capital raises, acquisitions, reserve-based loans, project finance, tax equity, sell-side mandates. I have been on both sides of the table.</p>
+        <p>I know what lenders look for. I know what gets deals approved and what gets them sent back. I know the difference between a financial package that inspires confidence and one that creates questions.</p>
+
+        <h2 style="margin-top: 48px;">Why North Star</h2>
+        <p>I built North Star Advisors because I saw the same pattern over and over: operationally excellent energy and mining companies with financial infrastructure that had not kept pace. Not because they were doing anything wrong - because their focus was where it should be, on operations. But when it came time to raise capital, do a deal, or prepare for an exit, the financial side was not ready for the moment.</p>
+        <p>These companies do not need a full-time CFO. They need a financial partner who has the institutional experience, who speaks the language of lenders and investors, and who can be in the room for the moments that matter. That is what I do.</p>
+
+        <h2 style="margin-top: 48px;">How I Work</h2>
+        <p>I take a small number of clients at a time because this only works if I genuinely know your business and your numbers. When we work together, I am in your meetings, in your decisions, and beside you for the crossings that define what comes next for your company.</p>
+        <p>No long-term contracts required. Every engagement starts with a conversation and grows from there.</p>
+
+        <a href="https://cal.com/bframe/30min" class="btn btn--primary" style="margin-top: 32px;" target="_blank" rel="noopener">Book a Free 30-Minute Assessment</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .about-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .guide__photo-placeholder {
+    background: var(--navy-light);
+    border: var(--border-card);
+    border-radius: var(--radius-lg);
+    aspect-ratio: 3/4;
+    max-height: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 24px;
+  }
+  .guide__photo-placeholder span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+  .guide__photo-placeholder small {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+  .about-text h2 { margin-bottom: 20px; }
+  .about-text p {
+    color: var(--text-muted);
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    margin-bottom: 16px;
+  }
+  @media (max-width: 768px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+</style>

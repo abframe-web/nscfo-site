@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Book Your Free Financeability Assessment | North Star Advisors"
+  description="30 minutes with Brad Frame. A working conversation about where your company is headed and how to get there. Free. No pitch."
+>
+  <section class="page-hero" style="text-align: center;">
+    <div class="container">
+      <span class="eyebrow">Get Started</span>
+      <h1>Book Your Free <span class="gold">Financeability Assessment</span></h1>
+      <p style="max-width: 50ch; margin: 0 auto;">30 minutes with Brad. A working conversation about where your company is headed and what the financial side needs to look like. No cost. No pitch.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width: 800px;">
+      <div class="cal-embed">
+        <div class="cal-placeholder">
+          <p>Booking calendar loads here</p>
+          <a href="https://cal.com/bframe/30min" class="btn btn--primary" target="_blank" rel="noopener">Open Booking Page</a>
+        </div>
+      </div>
+
+      <div class="contact-info" style="margin-top: 64px;">
+        <h3>What to Expect</h3>
+        <div class="expect-grid">
+          <div class="expect-item">
+            <h4>Before the Call</h4>
+            <p>No preparation needed. Come as you are. If you want to share anything in advance, email Brad at brad.frame@nscfo.com.</p>
+          </div>
+          <div class="expect-item">
+            <h4>During the Call</h4>
+            <p>We talk about where your company is headed - growth, capital, deals, exit - and what the financial infrastructure looks like today vs. where it needs to be.</p>
+          </div>
+          <div class="expect-item">
+            <h4>After the Call</h4>
+            <p>You walk away with honest, specific insight. If there is a fit, we discuss next steps. If not, you still walk away with clarity.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 48px; text-align: center;">
+        <p style="color: var(--text-muted); font-size: 0.9375rem;">Prefer email? Reach Brad directly at <a href="mailto:brad.frame@nscfo.com" style="color: var(--gold);">brad.frame@nscfo.com</a></p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .cal-embed {
+    background: var(--navy-light);
+    border: var(--border-card);
+    border-radius: var(--radius-lg);
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .cal-placeholder {
+    text-align: center;
+    padding: 40px;
+  }
+  .cal-placeholder p {
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+  .expect-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 24px;
+  }
+  .expect-item {
+    background: var(--navy-light);
+    border: var(--border-card);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+  }
+  .expect-item h4 {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .expect-item p {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+  @media (max-width: 768px) {
+    .expect-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,202 @@
+---
+// Header component - sticky nav with logo and CTA
+---
+
+<header class="header">
+  <div class="header__inner container">
+    <a href="/" class="header__logo" aria-label="North Star Advisors - Home">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L18.5 12L28 12L20.5 18L23 28L16 22L9 28L11.5 18L4 12L13.5 12L16 2Z" fill="#EEA62B" stroke="#EEA62B" stroke-width="0.5"/>
+      </svg>
+      <span class="header__wordmark">
+        <strong>North Star</strong>
+        <small>ADVISORS</small>
+      </span>
+    </a>
+
+    <nav class="header__nav" aria-label="Main navigation">
+      <div class="header__dropdown">
+        <button class="header__link" aria-expanded="false">How We Help</button>
+        <div class="header__dropdown-menu">
+          <a href="/grow">Grow</a>
+          <a href="/raise-capital">Raise Capital</a>
+          <a href="/acquire">Acquire</a>
+          <a href="/exit">Exit</a>
+        </div>
+      </div>
+      <div class="header__dropdown">
+        <button class="header__link" aria-expanded="false">Tools</button>
+        <div class="header__dropdown-menu">
+          <a href="/tools/financeability-scorecard">Financeability Scorecard</a>
+          <a href="/tools/valuation-calculator">Valuation Calculator</a>
+          <a href="/tools/acquisition-estimator">Acquisition Estimator</a>
+        </div>
+      </div>
+      <a href="/insights" class="header__link">Insights</a>
+      <a href="/about" class="header__link">About</a>
+    </nav>
+
+    <a href="https://cal.com/bframe/30min" class="header__cta" target="_blank" rel="noopener">Book a Free Assessment</a>
+
+    <button class="header__mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<style>
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(9, 17, 32, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+
+  .header__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .header__wordmark {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+
+  .header__wordmark strong {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--cream);
+    letter-spacing: 0.02em;
+  }
+
+  .header__wordmark small {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.625rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  .header__nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .header__link {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--cream);
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background 0.15s;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .header__link:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .header__dropdown {
+    position: relative;
+  }
+
+  .header__dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 220px;
+    background: var(--navy);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  }
+
+  .header__dropdown:hover .header__dropdown-menu {
+    display: block;
+  }
+
+  .header__dropdown-menu a {
+    display: block;
+    padding: 10px 16px;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    border-radius: 6px;
+    transition: all 0.15s;
+  }
+
+  .header__dropdown-menu a:hover {
+    color: var(--cream);
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .header__cta {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 8px 24px;
+    border-radius: 6px;
+    transition: all 0.2s;
+  }
+
+  .header__cta:hover {
+    background: var(--gold);
+    color: var(--dark-text);
+  }
+
+  .header__mobile-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+  }
+
+  .header__mobile-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--cream);
+    border-radius: 2px;
+    transition: all 0.2s;
+  }
+
+  @media (max-width: 900px) {
+    .header__nav {
+      display: none;
+    }
+    .header__cta {
+      display: none;
+    }
+    .header__mobile-toggle {
+      display: flex;
+    }
+  }
+</style>

@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Raise Capital: Preparing for Debt, Equity, or Refinance | North Star Advisors"
+  description="Getting the best terms on your next financing. We build the models, projections, and capital structure analysis so you negotiate from a position of strength."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Your Next Move</span>
+      <h1>Raise Capital: Getting the Best Terms on <span class="gold">Your Next Financing.</span></h1>
+      <p>Whether it is a borrowing base review, a refinance, a new facility, or a PE raise - the companies that walk in prepared walk out with better results.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <div class="content-main">
+        <h2>You Should Be Negotiating Your Terms, Not Just Receiving Them</h2>
+        <p>Capital markets reward preparation. The companies that walk into a borrowing base review with a clean model, a defensible reserve report, and a clear capital allocation story get better terms. The ones that show up with last quarter's financials and a verbal explanation do not.</p>
+        <p>We build the financial infrastructure that puts you in a position of strength before you sit down with lenders or investors. The models. The projections. The capital structure analysis. The covenant impact analysis. The story that connects your operations to your numbers in a way that capital providers understand and trust.</p>
+        <p>Brad has been on the other side of this table - at JP Morgan and Bank of America, evaluating exactly these packages. He knows what gets approved, what gets better terms, and what gets sent back for more work.</p>
+
+        <h3 style="margin-top: 48px;">What This Looks Like</h3>
+        <ul class="feature-list">
+          <li>Borrowing base preparation and reserve-based lending support</li>
+          <li>Capital structure analysis and optimization</li>
+          <li>Financial model builds for lender and investor presentations</li>
+          <li>Covenant modeling and sensitivity analysis</li>
+          <li>Investor-ready reporting packages</li>
+          <li>Due diligence preparation and data room organization</li>
+          <li>Term sheet review and negotiation support</li>
+        </ul>
+      </div>
+      <aside class="content-sidebar">
+        <div class="sidebar-card">
+          <h4>Related Crossings</h4>
+          <a href="/grow">Grow &rarr;</a>
+          <a href="/acquire">Acquire &rarr;</a>
+          <a href="/exit">Exit &rarr;</a>
+        </div>
+        <div class="sidebar-card">
+          <h4>Start Here</h4>
+          <p>Book a free 30-minute Financeability Assessment with Brad to talk about your capital raise.</p>
+          <a href="https://cal.com/bframe/30min" class="btn btn--primary" style="margin-top: 16px; font-size: 0.875rem; padding: 10px 24px;" target="_blank" rel="noopener">Book Your Assessment</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content-grid { display: grid; grid-template-columns: 1fr 340px; gap: 64px; align-items: start; }
+  .content-main h2 { margin-bottom: 24px; }
+  .content-main p { color: var(--text-muted); font-size: 1.0625rem; line-height: 1.8; margin-bottom: 20px; }
+  .feature-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+  .feature-list li { padding-left: 24px; position: relative; color: var(--text-muted); font-size: 0.9375rem; line-height: 1.6; }
+  .feature-list li::before { content: ''; position: absolute; left: 0; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .sidebar-card { background: var(--navy-light); border: var(--border-card); border-radius: var(--radius-lg); padding: 28px; margin-bottom: 24px; }
+  .sidebar-card h4 { font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+  .sidebar-card a { display: block; font-size: 0.875rem; color: var(--text-muted); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); transition: color 0.15s; }
+  .sidebar-card a:hover { color: var(--cream); }
+  .sidebar-card p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+  @media (max-width: 900px) { .content-grid { grid-template-columns: 1fr; gap: 40px; } }
+</style>

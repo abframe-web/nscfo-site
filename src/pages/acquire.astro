@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Acquire: Making the Deal Work Financially | North Star Advisors"
+  description="Making the deal work - financially, not just operationally. Deal models, financing structure, pro forma analysis, and integration economics for energy and mining acquisitions."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Your Next Move</span>
+      <h1>Acquire: Making the Deal Work - <span class="gold">Financially, Not Just Operationally.</span></h1>
+      <p>You have a target. The strategic fit is there. We make sure the financial side is just as strong.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <div class="content-main">
+        <h2>Go Into the Deal Knowing Exactly What You Are Buying</h2>
+        <p>The operational thesis on an acquisition is usually clear. You can see the assets, the production, the contracts, the people. The financial side is where deals get complicated - and where the difference between a good acquisition and a regrettable one usually lives.</p>
+        <p>We build the financial analysis that gives you total clarity before you commit. The deal model that stress-tests the economics. The financing structure that optimizes your cost of capital. The pro forma that shows what the combined entity looks like. The covenant impact analysis that tells you whether your existing credit facility can handle it. The integration economics that separate real synergies from wishful thinking.</p>
+
+        <h3 style="margin-top: 48px;">What This Looks Like</h3>
+        <ul class="feature-list">
+          <li>Acquisition financial modeling and valuation</li>
+          <li>Pro forma analysis for the combined entity</li>
+          <li>Financing structure and cost of capital optimization</li>
+          <li>Covenant impact and credit facility analysis</li>
+          <li>Working capital and integration cost modeling</li>
+          <li>Synergy identification and validation</li>
+          <li>Due diligence financial support</li>
+        </ul>
+      </div>
+      <aside class="content-sidebar">
+        <div class="sidebar-card">
+          <h4>Related Crossings</h4>
+          <a href="/grow">Grow &rarr;</a>
+          <a href="/raise-capital">Raise Capital &rarr;</a>
+          <a href="/exit">Exit &rarr;</a>
+        </div>
+        <div class="sidebar-card">
+          <h4>Start Here</h4>
+          <p>Book a free 30-minute Financeability Assessment with Brad to talk about your acquisition.</p>
+          <a href="https://cal.com/bframe/30min" class="btn btn--primary" style="margin-top: 16px; font-size: 0.875rem; padding: 10px 24px;" target="_blank" rel="noopener">Book Your Assessment</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content-grid { display: grid; grid-template-columns: 1fr 340px; gap: 64px; align-items: start; }
+  .content-main h2 { margin-bottom: 24px; }
+  .content-main p { color: var(--text-muted); font-size: 1.0625rem; line-height: 1.8; margin-bottom: 20px; }
+  .feature-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+  .feature-list li { padding-left: 24px; position: relative; color: var(--text-muted); font-size: 0.9375rem; line-height: 1.6; }
+  .feature-list li::before { content: ''; position: absolute; left: 0; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .sidebar-card { background: var(--navy-light); border: var(--border-card); border-radius: var(--radius-lg); padding: 28px; margin-bottom: 24px; }
+  .sidebar-card h4 { font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+  .sidebar-card a { display: block; font-size: 0.875rem; color: var(--text-muted); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); transition: color 0.15s; }
+  .sidebar-card a:hover { color: var(--cream); }
+  .sidebar-card p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+  @media (max-width: 900px) { .content-grid { grid-template-columns: 1fr; gap: 40px; } }
+</style>

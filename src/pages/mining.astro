@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Mining Operations CFO Services | North Star Advisors"
+  description="Fractional CFO for mining companies. PV-10 valuation, reserve life analysis, capex forecasting, stripping ratios, and mine life financial planning."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Sector Focus</span>
+      <h1>Mining <span class="gold">Operations</span></h1>
+      <p>Base metals, precious metals, critical minerals. PV-10, reserve life index, ore grade tracking, capex intensity, and mine life planning.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <div class="content-main">
+        <h2>Financial Leadership for Mining Companies</h2>
+        <p>Mining is one of the most capital-intensive sectors in the resource space. Long development timelines, commodity price exposure, reserve risk, and complex operating cost structures mean the financial side of the business needs dedicated, expert attention.</p>
+        <p>We bring the financial rigor that institutional investors and lenders expect - reserve valuation, capex planning, cost-per-ounce tracking, and capital structure optimization - delivered as your fractional CFO.</p>
+
+        <h3 style="margin-top: 48px;">Mining Financial Expertise</h3>
+        <ul class="feature-list">
+          <li>PV-10 methodology and reserve valuation</li>
+          <li>Stripping ratios and ore grade financial modeling</li>
+          <li>Reserve confidence categories and life-of-mine planning</li>
+          <li>Capital expenditure forecasting and mine depletion modeling</li>
+          <li>Streaming deal and royalty financial analysis</li>
+          <li>Cost-per-ounce and all-in sustaining cost tracking</li>
+          <li>Commodity hedging strategy</li>
+        </ul>
+      </div>
+      <aside class="content-sidebar">
+        <div class="sidebar-card">
+          <h4>Other Sectors</h4>
+          <a href="/power">Power & Utilities &rarr;</a>
+          <a href="/upstream">Upstream Oil & Gas &rarr;</a>
+          <a href="/midstream">Midstream &rarr;</a>
+          <a href="/oilfield-services">Oilfield Services &rarr;</a>
+        </div>
+        <div class="sidebar-card">
+          <h4>Start Here</h4>
+          <p>Book a free 30-minute Financeability Assessment to discuss your mining company's financial infrastructure.</p>
+          <a href="https://cal.com/bframe/30min" class="btn btn--primary" style="margin-top: 16px; font-size: 0.875rem; padding: 10px 24px;" target="_blank" rel="noopener">Book Your Assessment</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content-grid { display: grid; grid-template-columns: 1fr 340px; gap: 64px; align-items: start; }
+  .content-main h2 { margin-bottom: 24px; }
+  .content-main p { color: var(--text-muted); font-size: 1.0625rem; line-height: 1.8; margin-bottom: 20px; }
+  .feature-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+  .feature-list li { padding-left: 24px; position: relative; color: var(--text-muted); font-size: 0.9375rem; line-height: 1.6; }
+  .feature-list li::before { content: ''; position: absolute; left: 0; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .sidebar-card { background: var(--navy-light); border: var(--border-card); border-radius: var(--radius-lg); padding: 28px; margin-bottom: 24px; }
+  .sidebar-card h4 { font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+  .sidebar-card a { display: block; font-size: 0.875rem; color: var(--text-muted); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); transition: color 0.15s; }
+  .sidebar-card a:hover { color: var(--cream); }
+  .sidebar-card p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+  @media (max-width: 900px) { .content-grid { grid-template-columns: 1fr; gap: 40px; } }
+</style>

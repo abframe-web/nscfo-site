@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Power Generation & Utilities CFO Services | North Star Advisors"
+  description="Fractional CFO services for IPPs, utilities, renewable developers, and power services companies. PPA modeling, capacity factor analysis, and capital structure optimization."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Sector Focus</span>
+      <h1>Power Generation & <span class="gold">Utilities</span></h1>
+      <p>Renewables, thermal, utilities, distributed generation, and battery storage. We speak the financial language of power - PPA contracts, capacity factor modeling, thermal spreads, and grid economics.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <div class="content-main">
+        <h2>Financial Leadership Built for the Power Sector</h2>
+        <p>Power companies operate in one of the most capital-intensive and financially complex sectors in energy. Between PPA structures, capacity factor variability, grid interconnection economics, and the evolving regulatory landscape, the financial side of the business demands specialized attention.</p>
+        <p>Whether you are an IPP scaling a renewable portfolio, a utility managing rate case preparation, or a power services firm navigating contract margins and equipment utilization - the financial infrastructure needs to match the complexity of the operations.</p>
+        <p>We bring the same rigor to your financial reporting, forecasting, and capital structure that institutional lenders and investors expect - because we have been on their side of the table.</p>
+
+        <h3 style="margin-top: 48px;">Power Sector Financial Expertise</h3>
+        <ul class="feature-list">
+          <li>PPA financial modeling and contract analysis</li>
+          <li>Capacity factor and availability factor tracking</li>
+          <li>Thermal spread analysis and margin optimization</li>
+          <li>Project finance and tax equity structuring support</li>
+          <li>Grid tariff and interconnection economics</li>
+          <li>Capital expenditure planning and amortization modeling</li>
+          <li>Renewable portfolio financial consolidation</li>
+          <li>Rate case financial preparation (utilities)</li>
+        </ul>
+
+        <h3 style="margin-top: 48px;">Who We Work With in Power</h3>
+        <ul class="feature-list">
+          <li>Independent Power Producers (IPPs) and renewable project developers</li>
+          <li>Utilities, municipal utilities, and electric cooperatives</li>
+          <li>Power services, EPC, and infrastructure maintenance firms</li>
+          <li>Distributed generation and battery storage companies</li>
+        </ul>
+      </div>
+      <aside class="content-sidebar">
+        <div class="sidebar-card">
+          <h4>Other Sectors</h4>
+          <a href="/upstream">Upstream Oil & Gas &rarr;</a>
+          <a href="/mining">Mining &rarr;</a>
+          <a href="/midstream">Midstream &rarr;</a>
+          <a href="/oilfield-services">Oilfield Services &rarr;</a>
+        </div>
+        <div class="sidebar-card">
+          <h4>Start Here</h4>
+          <p>Book a free 30-minute Financeability Assessment to discuss your power company's financial infrastructure.</p>
+          <a href="https://cal.com/bframe/30min" class="btn btn--primary" style="margin-top: 16px; font-size: 0.875rem; padding: 10px 24px;" target="_blank" rel="noopener">Book Your Assessment</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content-grid { display: grid; grid-template-columns: 1fr 340px; gap: 64px; align-items: start; }
+  .content-main h2 { margin-bottom: 24px; }
+  .content-main p { color: var(--text-muted); font-size: 1.0625rem; line-height: 1.8; margin-bottom: 20px; }
+  .feature-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+  .feature-list li { padding-left: 24px; position: relative; color: var(--text-muted); font-size: 0.9375rem; line-height: 1.6; }
+  .feature-list li::before { content: ''; position: absolute; left: 0; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .sidebar-card { background: var(--navy-light); border: var(--border-card); border-radius: var(--radius-lg); padding: 28px; margin-bottom: 24px; }
+  .sidebar-card h4 { font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+  .sidebar-card a { display: block; font-size: 0.875rem; color: var(--text-muted); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); transition: color 0.15s; }
+  .sidebar-card a:hover { color: var(--cream); }
+  .sidebar-card p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+  @media (max-width: 900px) { .content-grid { grid-template-columns: 1fr; gap: 40px; } }
+</style>

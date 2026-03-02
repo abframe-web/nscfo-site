@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Exit: Getting Full Value for What You Built | North Star Advisors"
+  description="The companies that get the strongest multiples start building the financial story early. Sell-side readiness, valuation narrative, EBITDA normalization, and buyer-ready reporting."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Your Next Move</span>
+      <h1>Exit: Getting Full Value for <span class="gold">What You Have Built.</span></h1>
+      <p>Whether it is 6 months out or 3 years, the companies that get the strongest multiples are the ones that start building the financial story early.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <div class="content-main">
+        <h2>You Built Something Valuable. The Exit Should Reflect That.</h2>
+        <p>Every buyer looks at the same thing: clean financials, defensible EBITDA, clear growth story, and a management team that has its numbers dialed. The companies that present this well get better multiples, smoother processes, and fewer re-trades.</p>
+        <p>We help you build the financial infrastructure and narrative that makes a buyer see exactly what your company is worth - and pay for it. That means normalizing EBITDA, building the add-back schedule, cleaning up the reporting, preparing the data room, and creating investor-grade financial packages that stand up to diligence.</p>
+        <p>The best time to start this work is 12 to 18 months before you plan to go to market. The second best time is now.</p>
+
+        <h3 style="margin-top: 48px;">What This Looks Like</h3>
+        <ul class="feature-list">
+          <li>Sell-side readiness assessment and roadmap</li>
+          <li>EBITDA normalization and add-back preparation</li>
+          <li>Valuation analysis and narrative development</li>
+          <li>Financial data room preparation</li>
+          <li>Working capital optimization</li>
+          <li>Buyer-ready reporting and financial packages</li>
+          <li>Management presentation financial support</li>
+        </ul>
+      </div>
+      <aside class="content-sidebar">
+        <div class="sidebar-card">
+          <h4>Related Crossings</h4>
+          <a href="/grow">Grow &rarr;</a>
+          <a href="/raise-capital">Raise Capital &rarr;</a>
+          <a href="/acquire">Acquire &rarr;</a>
+        </div>
+        <div class="sidebar-card">
+          <h4>Start Here</h4>
+          <p>Book a free 30-minute Financeability Assessment with Brad to talk about your exit timeline.</p>
+          <a href="https://cal.com/bframe/30min" class="btn btn--primary" style="margin-top: 16px; font-size: 0.875rem; padding: 10px 24px;" target="_blank" rel="noopener">Book Your Assessment</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content-grid { display: grid; grid-template-columns: 1fr 340px; gap: 64px; align-items: start; }
+  .content-main h2 { margin-bottom: 24px; }
+  .content-main p { color: var(--text-muted); font-size: 1.0625rem; line-height: 1.8; margin-bottom: 20px; }
+  .feature-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+  .feature-list li { padding-left: 24px; position: relative; color: var(--text-muted); font-size: 0.9375rem; line-height: 1.6; }
+  .feature-list li::before { content: ''; position: absolute; left: 0; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .sidebar-card { background: var(--navy-light); border: var(--border-card); border-radius: var(--radius-lg); padding: 28px; margin-bottom: 24px; }
+  .sidebar-card h4 { font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+  .sidebar-card a { display: block; font-size: 0.875rem; color: var(--text-muted); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); transition: color 0.15s; }
+  .sidebar-card a:hover { color: var(--cream); }
+  .sidebar-card p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+  @media (max-width: 900px) { .content-grid { grid-template-columns: 1fr; gap: 40px; } }
+</style>

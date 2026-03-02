@@ -1,0 +1,131 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Grow: Scaling From $10M to $50M | North Star Advisors"
+  description="You are scaling fast. We build the financial infrastructure - forecasting, KPIs, reporting, covenant monitoring - so the financial side keeps pace with your operations."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Your Next Move</span>
+      <h1>Grow: Scaling the Business and <span class="gold">Building the Infrastructure to Match.</span></h1>
+      <p>You are growing and you want every part of the company to keep pace - including the financial side. Real-time forecasting. KPIs that actually drive decisions. Reporting that keeps your board, your lenders, and your leadership team aligned.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <div class="content-main">
+        <h2>A Financial Rhythm Built for Where You Are Going</h2>
+        <p>Companies between $10M and $50M in revenue hit an inflection point. The financial processes that got you here - the quarterly reporting, the basic forecasting, the annual budget that nobody looks at after January - those stop working. Not because they were bad. Because the company outgrew them.</p>
+        <p>You need a financial infrastructure that matches the pace of your operations. Rolling forecasts that update with real data. KPIs your leadership team actually uses in weekly decisions. Covenant monitoring that keeps you ahead of your lenders, not reacting to them. Board reporting that tells the story of a company going somewhere, not just a recap of what happened last quarter.</p>
+        <p>That is what we build. Not a one-time project. A financial rhythm that runs alongside your operations and evolves as the company grows.</p>
+
+        <h3 style="margin-top: 48px;">What This Looks Like</h3>
+        <ul class="feature-list">
+          <li>13-week rolling cash forecast updated weekly</li>
+          <li>Monthly financial reporting with KPIs and variance analysis</li>
+          <li>Covenant compliance monitoring and early warning systems</li>
+          <li>Board and investor communication packages</li>
+          <li>Budget vs. actual reporting with operational context</li>
+          <li>Cash conversion cycle optimization</li>
+          <li>Working capital management and improvement</li>
+        </ul>
+      </div>
+      <aside class="content-sidebar">
+        <div class="sidebar-card">
+          <h4>Related Crossings</h4>
+          <a href="/raise-capital">Raise Capital &rarr;</a>
+          <a href="/acquire">Acquire &rarr;</a>
+          <a href="/exit">Exit &rarr;</a>
+        </div>
+        <div class="sidebar-card">
+          <h4>Start Here</h4>
+          <p>Book a free 30-minute Financeability Assessment with Brad to talk about where your company is headed.</p>
+          <a href="https://cal.com/bframe/30min" class="btn btn--primary" style="margin-top: 16px; font-size: 0.875rem; padding: 10px 24px;" target="_blank" rel="noopener">Book Your Assessment</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content-grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 64px;
+    align-items: start;
+  }
+  .content-main h2 {
+    margin-bottom: 24px;
+  }
+  .content-main p {
+    color: var(--text-muted);
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+  .feature-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .feature-list li {
+    padding-left: 24px;
+    position: relative;
+    color: var(--text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+  .feature-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+  .sidebar-card {
+    background: var(--navy-light);
+    border: var(--border-card);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    margin-bottom: 24px;
+  }
+  .sidebar-card h4 {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .sidebar-card a {
+    display: block;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: color 0.15s;
+  }
+  .sidebar-card a:hover {
+    color: var(--cream);
+  }
+  .sidebar-card p {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+  @media (max-width: 900px) {
+    .content-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+</style>

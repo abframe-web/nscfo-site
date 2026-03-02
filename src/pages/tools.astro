@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Free Financial Tools for Energy & Mining CEOs | North Star Advisors"
+  description="Free tools for energy and mining leaders. Financeability Scorecard, Valuation Calculator, and Acquisition Cost Estimator."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Tools</span>
+      <h1>Free Financial <span class="gold">Tools</span></h1>
+      <p>Self-assessment tools built for energy and mining CEOs. No email required. Get clarity on your financial infrastructure in minutes.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="tools-grid">
+        <div class="card">
+          <p class="card__label">Self-Assessment</p>
+          <h3 class="card__title">Financeability Scorecard</h3>
+          <div class="card__divider"></div>
+          <p class="card__body">5 minutes. 25 questions across the 5 areas that determine whether your financial infrastructure is ready for your next move. Instant results.</p>
+          <a href="/tools/financeability-scorecard" class="card__link">Take the Scorecard &rarr;</a>
+        </div>
+        <div class="card">
+          <p class="card__label">Calculator</p>
+          <h3 class="card__title">Valuation Calculator</h3>
+          <div class="card__divider"></div>
+          <p class="card__body">Input your production, costs, and commodity price assumptions. Get valuation ranges based on DCF and trading comparables. Built for energy and mining.</p>
+          <a href="/tools/valuation-calculator" class="card__link">Run the Calculator &rarr;</a>
+        </div>
+        <div class="card">
+          <p class="card__label">Calculator</p>
+          <h3 class="card__title">Acquisition Cost Estimator</h3>
+          <div class="card__divider"></div>
+          <p class="card__body">Enter your debt and equity assumptions. See your cost of capital and how different financing structures impact acquisition economics.</p>
+          <a href="/tools/acquisition-estimator" class="card__link">Estimate Your Cost &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .card__link {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--gold);
+  }
+  .card__link:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 900px) {
+    .tools-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
